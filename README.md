@@ -1,11 +1,10 @@
 # Senior Cloud Architect / Cloud Engineer
 
 **AWS · GCP · Terraform · Platform Engineering · CI/CD**  
-Australia | Remote, with infrequent travel to Canberra
 
 ## Professional Profile
 
-Cloud architect and platform engineer with more than seven years of experience designing and delivering secure, automated cloud foundations across AWS and GCP. Strong Infrastructure as Code experience with Terraform and Terraform Cloud, CI/CD, Kubernetes/EKS and production operations. Built a greenfield AWS platform for regulated personal and payment data and supported a large enterprise application estate. Currently own GCP infrastructure and delivery automation while partnering with product and infrastructure teams on architecture, security and developer enablement. Experienced in translating needs into practical designs, guiding delivery and improving reliability through automation.
+Cloud architect and platform engineer with more than seven years of experience designing and delivering secure, automated cloud foundations across AWS and GCP. Strong Infrastructure as Code experience with Terraform and Terraform Cloud, CI/CD, Kubernetes/EKS and production operations. Built a greenfield AWS platform for regulated personal and payment data and supported a large enterprise application estate. Own GCP infrastructure and delivery automation while partnering with product and dev teams on architecture, security and developer enablement. Experienced in translating needs into practical designs, guiding delivery and improving reliability through automation.
 
 ## Core Capabilities
 
